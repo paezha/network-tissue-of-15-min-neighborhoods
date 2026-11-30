@@ -1,0 +1,16 @@
+---
+title: "The Network Tissue of 15-min Walksheds"
+author: "Antonio Paez and Anastasia Soukhov"
+format: docx
+editor: visual
+---
+
+## Abstract
+
+Fifteen-minutes neighborhoods, a form of normative chronourbanism based on cumulative opportunities, has attracted increasing interest as a way to reduce the need for motorized travel while improving urban livability and the health of the public. As the idea of fifteen-minutes neighborhoods develops traction in policy and planning circles, it seems timely to investigate the way street network design can support the stated goal of preserving or creating walkable neighborhoods.
+
+At the core of 15-minute neighborhoods is a walkshed, an area defined by the walkable isochrone of the eponymous fifteen minutes. Walksheds represent the spatial expression of movement potential embedded within the street network at a given location. While the influence of network structure on accessibility is well established, less attention has been paid to typologizing walksheds themselves as emergent products of street-network morphology. If the fifteen-minute travel time is held constant, why do some locations in the city generate expansive, coherent walksheds while others produce fragmented and constrained ones?
+
+Our objective on this paper is to examine the network "tissue" of 15-minute walksheds. This tissue is given by the topological and structural characteristics of the street networks that generate the spatial extent of walkability from a given location. Among the attributes of interest are the connectivity of the network locally, the density of intersections, the prevalence of certain network motifs, and other network attributes that potentially are key in defining the size, form, and spatial coherence of the walkshed. We then examine how these network-generated walkshed forms vary by degree of urbanity, identifying recurring configurations that emerge.
+
+Empirically, we use neighborhoods at the scale of Census Tracts in 41 major Metro Areas in the United States. These Metro areas comprise more than 40% of the total population of the United States, and provide a large and diverse set of urban built forms to examine. As a result of this research, we offer a simple reminder: 15-minute neighbourhoods are not only a function of destinations, but also of the networks that make that reachability possible. The aim of this research is therefore to develop a typology of 15-minute walksheds based on their underlying network characteristics. In doing so, this work shifts attention from the contents of walksheds to the network structures that generate them, providing a better understanding of how street networks support or constrain time-based accessibility planning.
